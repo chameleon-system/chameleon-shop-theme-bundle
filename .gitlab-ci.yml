@@ -2,6 +2,7 @@ include:
   - project: 'devops/gitlab-ci'
     ref: 'main'
     file:
+      - 'index.yaml'
       - 'release-sync.yaml'
 
 # This repo is mirrored to GitHub only, not to gitlab.opencode.de.
